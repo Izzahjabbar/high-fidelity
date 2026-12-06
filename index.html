@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8"><title>Generator Desain UINSI</title>
+<style>
+ body{font-family:Inter,Arial,sans-serif;margin:0;padding:16px;color:#1F2937;font-size:13px;line-height:1.5}
+ h1{font-size:15px;margin:0 0 8px;color:#1B5E20}
+ #log{background:#F1F8E9;border:1px solid #C8E6C9;border-radius:10px;padding:12px;min-height:90px}
+ .ok{color:#1B5E20;font-weight:700}.warn{color:#8A6500;font-weight:700}.err{color:#B3261E;font-weight:700}
+</style></head>
+<body>
+<h1>Generator Desain UINSI</h1>
+<p>Plugin ini membuat desain secara otomatis begitu dibuka. Tunggu sampai muncul tulisan "Selesai".</p>
+<div id="log">Menunggu...</div>
+<script>
+ window.addEventListener('message', function (e) {
+   var d = e.data; if (!d || d.type !== 'progress') return;
+   var el = document.getElementById('log');
+   el.className = ''; el.innerHTML = '<span class="' + (d.kind || '') + '"></span>';
+   el.firstChild.textContent = d.text;
+ });
+</script>
+</body></html>

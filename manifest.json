@@ -1,0 +1,8 @@
+{
+  "name": "Generator Desain Portal Mahasiswa UINSI",
+  "description": "Membuat 6 board high-fidelity (login, error, beranda, rencana studi) dengan teks native dan interaksi prototipe.",
+  "version": 2,
+  "code": "plugin.js",
+  "icon": "icon.png",
+  "permissions": ["content:read", "content:write"]
+}
